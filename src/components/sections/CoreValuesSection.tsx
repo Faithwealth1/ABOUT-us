@@ -1,31 +1,27 @@
 import React from 'react';
 import { ValueCard } from '../ui/ValueCard';
-import innovationImg from '/public/innovation.png';
-import integrityImg from '/public/integrity.png';
-import excellenceImg from '/public/excellence.png';
-import collaborationImg from '/public/collaboration.png';
 
 export const CoreValuesSection: React.FC = () => {
   const values = [
     {
       title: "Innovation",
       description: "We embrace creativity and forward-thinking to deliver cutting-edge solutions.",
-      image: innovationImg
+      image: '/innovation.png', // ✅ direct URL
     },
     {
       title: "Integrity",
       description: "Transparency and honesty are the cornerstones of our business practices.",
-      image: integrityImg
+      image: '/integrity.png', // ✅
     },
     {
       title: "Excellence",
       description: "We are committed to delivering quality in everything we do.",
-      image: excellenceImg
+      image: '/excellence.png', // ✅
     },
     {
       title: "Collaboration",
       description: "Working together with clients and partners to achieve shared goals.",
-      image: collaborationImg
+      image: '/collaboration.png', // ✅
     }
   ];
 

@@ -1,25 +1,22 @@
 import React from 'react';
 import { FeatureCard } from '../ui/FeatureCard';
-import card1Img from '/public/card 1.png';
-import card2Img from '/public/card 2.png';
-import card3Img from '/public/card 3.png';
 
 export const WhyChooseUsSection: React.FC = () => {
   const features = [
     {
       title: "Expertise in multiple industries",
       description: "Our diverse experience across sectors allows us to deliver solutions that align with industry best practices and emerging trends.",
-      image: card1Img
+      image: '/card-1.png', // ✅ direct public path
     },
     {
       title: "Tailored solutions for unique challenges",
       description: "We design strategies that address your organization's specific needs, ensuring measurable impact and long-term growth.",
-      image: card2Img
+      image: '/card-2.png', // ✅
     },
     {
       title: "Proven success with leading organizations",
       description: "Our track record with top companies demonstrates our ability to drive transformation and deliver results that matter.",
-      image: card3Img
+      image: '/card-3.png', // ✅
     }
   ];
 
